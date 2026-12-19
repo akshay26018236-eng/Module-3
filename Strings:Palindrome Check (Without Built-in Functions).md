@@ -10,11 +10,19 @@ To write a Python program to check whether the string `"google"` is a **palindro
    - If they are equal, print that the string is a palindrome.
    - Otherwise, print that it is not a palindrome.
 4. Execute the program.
-
 ## 🧾 Program
-
-Add code here
-
+```python
+s = "google"
+rev = s[::-1]
+if s == rev:
+    print("Palindrome")
+else:
+    print("Not a Palindrome")
+```
 ## Output
-
+```text
+Not a Palindrome
+```
 ## Result
+Thus, the Python program to check whether the string "google" is a palindrome using string slicing was executed successfully.
+
